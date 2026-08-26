@@ -1,0 +1,157 @@
+header{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+header nav {
+    display: flex;
+    gap: 40px;
+}
+header button{
+    width: 153px;
+    height: 48px;
+    border-radius: 30px;
+    background: none;
+    color: white;
+}
+body{
+   color: white;
+}
+.card{
+    width: 300px;
+    height: 189px;
+    text-align: center;
+
+}
+
+.ada {
+    width: 730px;
+    height: 156px;
+    display: flex;
+    justify-content: space-around;
+     gap: 70px;
+     margin: auto;
+     padding: 59px;
+    color: white;
+}
+
+.box {
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-start;
+  gap: 40px;
+  margin-bottom: 80px;
+}
+
+body{
+    background-color: #004047;
+}
+main h1 {
+  margin-top: 0;
+  text-align: center;
+}
+main{
+  
+    flex-wrap: wrap
+}
+.clients {
+ background-color: #003f43;
+  text-align: center;
+  padding: 100px 50px;
+}
+
+.clients h1 {
+  color: white;
+  font-size: 25px;
+  margin-bottom: 25px;
+}
+
+.logos {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  gap: 30px;
+}
+
+.logos span {
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.ready {
+  background-color: #f57b7e;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 35px;
+}
+
+.ready h1 {
+  color: #003f43;
+}
+
+.ready button {
+  background-color: transparent;
+  border: 1px solid #003f43;
+  border-radius: 20px;
+  padding: 8px 25px;
+  cursor: pointer;
+}
+
+footer {
+  background-color: #003f43;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 80px;
+}
+
+footer h2 {
+  margin: 0;
+}
+
+.social {
+  display: flex;
+  gap: 15px;
+}
+.plus {
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  background-color: #f67b7f;
+  color: white;
+  border: 0;
+  font-size: 24px;
+  font-weight: bold;
+  padding: 0;
+  line-height: 35px;
+  text-align: center;
+}
+
+@media(max-width:500px){
+  nav{
+    display: none;
+
+  }
+
+}@media(max-width:100px){
+  nav{
+    display: none;
+
+  }
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
